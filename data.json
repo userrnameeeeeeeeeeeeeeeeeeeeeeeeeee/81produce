@@ -1,0 +1,1268 @@
+{
+  "stats": {
+    "nodes": 20,
+    "edges": 85,
+    "components": 1,
+    "largestComponent": 20,
+    "density": 0.4474,
+    "communities": 3,
+    "appearances": 213,
+    "works": 133,
+    "pairEvents": 122,
+    "uniquePairs": 85
+  },
+  "nodes": [
+    {
+      "id": "P100",
+      "label": "長岡龍歩",
+      "degree": 15,
+      "weightedDegree": 26,
+      "degreeCentrality": 0.7895,
+      "betweenness": 0.0886,
+      "closeness": 0.8261,
+      "eigenvector": 0.4347,
+      "community": 1,
+      "appearances": 41,
+      "works": [
+        "BLACK TORCH",
+        "DARK MOON -黒の月:月の祭壇-",
+        "LV999の村人",
+        "MAO",
+        "NEEDY GIRL OVERDOSE",
+        "TRIGUN STARGAZE",
+        "あかね噺",
+        "うるわしの宵の月",
+        "お気楽領主の楽しい領地防衛",
+        "これ描いて死ね",
+        "ゆるゆる図鑑",
+        "よわよわ先生",
+        "オタクに優しいギャルはいない!?",
+        "デッドアカウント",
+        "ポンコツ風紀委員とスカート丈が不適切なJKの話",
+        "ヤニねこ",
+        "世界最強の魔女、始めました",
+        "冰剣の魔術師が世界を統べるII",
+        "凶乱令嬢ニア・リストン 病弱令嬢に転生した神殺しの武人の華麗なる無双録",
+        "勇者パーティを追い出された器用貧乏",
+        "呪術廻戦 死滅回游 前編",
+        "多聞くん今どっち!?",
+        "姫騎士は蛮族の嫁",
+        "幼馴染とはラブコメにならない",
+        "新テニスの王子様 U-17 WORLD CUP 決勝メンバー決定戦",
+        "日本三國",
+        "最強の職業は勇者でも賢者でもなく鑑定士(仮)らしいですよ？",
+        "株式会社マジルミエ 第2期",
+        "桃源暗鬼 第2期",
+        "炎炎ノ消防隊 参ノ章 第2クール",
+        "無職転生III ～異世界行ったら本気だす～",
+        "特装合体ロボ ジョブレイバー 第2期",
+        "真夜中ハートチューン",
+        "綺麗にしてもらえますか。",
+        "茉莉花ちゃんの好感度はぶっ壊れている。",
+        "超巡！超条先輩",
+        "転生したらドラゴンの卵だった ～最強以外目指さねぇ～",
+        "転生した大聖女は、聖女であることをひた隠す",
+        "透明な夜に駆ける君と、目に見えない恋をした。",
+        "霧尾ファンクラブ",
+        "骸骨騎士様、只今異世界へお出掛け中II"
+      ]
+    },
+    {
+      "id": "P056",
+      "label": "榊原優希",
+      "degree": 14,
+      "weightedDegree": 21,
+      "degreeCentrality": 0.7368,
+      "betweenness": 0.1228,
+      "closeness": 0.7917,
+      "eigenvector": 0.3347,
+      "community": 1,
+      "appearances": 14,
+      "works": [
+        "BEYBLADE X ベイキングダム編",
+        "Dr.STONE SCIENCE FUTURE 第3クール",
+        "PLANNOSAURUS ガチコセイブツ部",
+        "ぷにるんず ぷに4",
+        "アルネの事件簿",
+        "ガンバレ！中村くん!!",
+        "ケロロ軍曹☆",
+        "シャンピニオンの魔女",
+        "レッツゴー怪奇組",
+        "勇者パーティーにかわいい子がいたので、告白してみた。",
+        "君のことが大大大大大好きな100人の彼女 第3期",
+        "呪術廻戦 死滅回游 前編",
+        "岩元先輩ノ推薦",
+        "桃源暗鬼 第2期"
+      ]
+    },
+    {
+      "id": "P133",
+      "label": "三木眞一郎",
+      "degree": 9,
+      "weightedDegree": 17,
+      "degreeCentrality": 0.4737,
+      "betweenness": 0.0143,
+      "closeness": 0.6333,
+      "eigenvector": 0.353,
+      "community": 1,
+      "appearances": 26,
+      "works": [
+        "BLEACH 千年血戦篇 第4クール",
+        "MFゴースト 3rd Season",
+        "TRIGUN STARGAZE",
+        "あかね噺",
+        "ただいま、おじゃまされます！",
+        "オタクに優しいギャルはいない!?",
+        "ドロヘドロ Season2",
+        "ヘルモード ～やり込み好きのゲーマーは廃設定の異世界で無双する～ 第2期",
+        "勇者のクズ",
+        "勇者刑に処す 懲罰勇者9004隊刑務記録",
+        "君のことが大大大大大好きな100人の彼女 第3期",
+        "呪術廻戦 死滅回游 前編",
+        "女神「異世界転生何になりたいですか」俺「勇者の肋骨で」",
+        "幼女戦記II",
+        "悪役令嬢は隣国の王太子に溺愛される",
+        "新テニスの王子様 U-17 WORLD CUP 決勝メンバー決定戦",
+        "火喰鳥 羽州ぼろ鳶組",
+        "炎の闘球女 ドッジ弾子",
+        "神の雫",
+        "葬送のフリーレン 第2期",
+        "貴族転生 ～恵まれた生まれから最強の力を得る～",
+        "超巡！超条先輩",
+        "転生したら剣でした II",
+        "魔入りました！入間くん 第4シリーズ",
+        "魔法騎士レイアース (2026)",
+        "黄泉のツガイ"
+      ]
+    },
+    {
+      "id": "P052",
+      "label": "駒田航",
+      "degree": 11,
+      "weightedDegree": 16,
+      "degreeCentrality": 0.5789,
+      "betweenness": 0.0535,
+      "closeness": 0.6786,
+      "eigenvector": 0.2312,
+      "community": 3,
+      "appearances": 10,
+      "works": [
+        "BEYBLADE X ベイキングダム編",
+        "DARK MOON -黒の月:月の祭壇-",
+        "ぐらんぶる Season 3",
+        "ふんばるず",
+        "エリスの聖杯",
+        "ポンコツ風紀委員とスカート丈が不適切なJKの話",
+        "朱色の仮面",
+        "花ざかりの君たちへ",
+        "花ざかりの君たちへ 第2期",
+        "逃がした魚は大きかったが釣りあげた魚が大きすぎた件"
+      ]
+    },
+    {
+      "id": "P112",
+      "label": "羽多野渉",
+      "degree": 11,
+      "weightedDegree": 16,
+      "degreeCentrality": 0.5789,
+      "betweenness": 0.0791,
+      "closeness": 0.7037,
+      "eigenvector": 0.2377,
+      "community": 2,
+      "appearances": 10,
+      "works": [
+        "BLACK TORCH",
+        "Duel Masters LOST 忘却の太陽",
+        "Duel Masters LOST 断罪の少年",
+        "Fate/strange Fake",
+        "ダイヤのA actII Second Season",
+        "パンどろぼう",
+        "左ききのエレン",
+        "文豪ストレイドッグス わん！2",
+        "桃源暗鬼 第2期",
+        "炎の闘球女 ドッジ弾子"
+      ]
+    },
+    {
+      "id": "P138",
+      "label": "三宅健太",
+      "degree": 11,
+      "weightedDegree": 16,
+      "degreeCentrality": 0.5789,
+      "betweenness": 0.0595,
+      "closeness": 0.7037,
+      "eigenvector": 0.2199,
+      "community": 2,
+      "appearances": 14,
+      "works": [
+        "Fate/strange Fake",
+        "ふんばるず",
+        "ガンバレ！中村くん!!",
+        "ニワトリ・ファイター",
+        "ブチ切れ令嬢は報復を誓いました。 ―魔導書の力で祖国を叩き潰します―",
+        "ヴィジランテ -僕のヒーローアカデミア ILLEGALS- 第2期",
+        "刃牙道",
+        "姫様“拷問”の時間です 第2期",
+        "左ききのエレン",
+        "帰還者の魔法は特別です 第2期",
+        "最強の職業は勇者でも賢者でもなく鑑定士(仮)らしいですよ？",
+        "異世界でチート能力を手にした俺は、現実世界をも無双する TVSP",
+        "逃げ上手の若君 第2期",
+        "野生のラスボスが現れた！ 第2期"
+      ]
+    },
+    {
+      "id": "P082",
+      "label": "武内駿輔",
+      "degree": 11,
+      "weightedDegree": 15,
+      "degreeCentrality": 0.5789,
+      "betweenness": 0.0654,
+      "closeness": 0.7037,
+      "eigenvector": 0.2437,
+      "community": 2,
+      "appearances": 15,
+      "works": [
+        "BLEACH 千年血戦篇 第4クール",
+        "PSYREN -サイレン-",
+        "アオアシ Season2",
+        "アルネの事件簿",
+        "ガンバレ！中村くん!!",
+        "キルアオ",
+        "スノウボールアース",
+        "ダイヤのA actII Second Season",
+        "ハイスクール！奇面組",
+        "二十世紀電氣目録 ユーレカ・エヴリカ",
+        "北斗の拳 -FIST OF THE NORTH STAR-",
+        "日本三國",
+        "東京リベンジャーズ 三天戦争編",
+        "野生のラスボスが現れた！ 第2期",
+        "鎧真伝サムライトルーパー"
+      ]
+    },
+    {
+      "id": "P102",
+      "label": "中島ヨシキ",
+      "degree": 10,
+      "weightedDegree": 15,
+      "degreeCentrality": 0.5263,
+      "betweenness": 0.0199,
+      "closeness": 0.6786,
+      "eigenvector": 0.2701,
+      "community": 1,
+      "appearances": 11,
+      "works": [
+        "Dr.STONE SCIENCE FUTURE 第3クール",
+        "アオアシ Season2",
+        "キルアオ",
+        "世界最強の後衛 ～迷宮国の新人探索者～",
+        "勇者のクズ",
+        "勇者パーティを追い出された器用貧乏",
+        "桃源暗鬼 第2期",
+        "神の庭付き楠木邸",
+        "神の雫",
+        "穏やか貴族の休暇のすすめ。",
+        "転生したらスライムだった件 第4期"
+      ]
+    },
+    {
+      "id": "P107",
+      "label": "西山宏太朗",
+      "degree": 11,
+      "weightedDegree": 14,
+      "degreeCentrality": 0.5789,
+      "betweenness": 0.0575,
+      "closeness": 0.7037,
+      "eigenvector": 0.1961,
+      "community": 3,
+      "appearances": 7,
+      "works": [
+        "ふんばるず",
+        "わたしの幸せな結婚 特別篇",
+        "クレバテスII ―魔獣の王と偽りの勇者伝承―",
+        "桃源暗鬼 第2期",
+        "花ざかりの君たちへ",
+        "花ざかりの君たちへ 第2期",
+        "貸した魔力は【リボ払い】で強制徴収"
+      ]
+    },
+    {
+      "id": "P018",
+      "label": "江口拓也",
+      "degree": 9,
+      "weightedDegree": 13,
+      "degreeCentrality": 0.4737,
+      "betweenness": 0.017,
+      "closeness": 0.6552,
+      "eigenvector": 0.2446,
+      "community": 1,
+      "appearances": 13,
+      "works": [
+        "Re:ゼロから始める異世界生活 4th season",
+        "dreamland",
+        "あかね噺",
+        "おじさんはカワイイものがお好き。",
+        "ぐらんぶる Season 3",
+        "ガンバレ！中村くん!!",
+        "上伊那ぼたん、酔へる姿は百合の花",
+        "刃牙道",
+        "東京リベンジャーズ 三天戦争編",
+        "自動販売機に生まれ変わった俺は迷宮を彷徨う 3rd season",
+        "転生したらスライムだった件 第4期",
+        "骸骨騎士様、只今異世界へお出掛け中II",
+        "魔入りました！入間くん 第4シリーズ"
+      ]
+    },
+    {
+      "id": "P053",
+      "label": "斉藤壮馬",
+      "degree": 9,
+      "weightedDegree": 13,
+      "degreeCentrality": 0.4737,
+      "betweenness": 0.0362,
+      "closeness": 0.6552,
+      "eigenvector": 0.2223,
+      "community": 1,
+      "appearances": 12,
+      "works": [
+        "BEYBLADE X ベイキングダム編",
+        "PSYREN -サイレン-",
+        "「きみを愛する気はない」と言った次期公爵様がなぜか溺愛してきます",
+        "ようこそ実力至上主義の教室へ 4th Season 2年生編1学期",
+        "パーフェクトアディクション",
+        "マリッジトキシン",
+        "レッツゴー怪奇組",
+        "ワールド イズ ダンシング",
+        "傷だらけ聖女より報復をこめて Season2",
+        "呪術廻戦 死滅回游 前編",
+        "天は赤い河のほとり",
+        "穏やか貴族の休暇のすすめ。"
+      ]
+    },
+    {
+      "id": "P016",
+      "label": "鵜澤正太郎",
+      "degree": 9,
+      "weightedDegree": 12,
+      "degreeCentrality": 0.4737,
+      "betweenness": 0.0233,
+      "closeness": 0.6333,
+      "eigenvector": 0.1749,
+      "community": 2,
+      "appearances": 7,
+      "works": [
+        "Duel Masters LOST 忘却の太陽",
+        "Duel Masters LOST 断罪の少年",
+        "Fate/strange Fake",
+        "ふんばるず",
+        "スノウボールアース",
+        "特装合体ロボ ジョブレイバー 第2期",
+        "自動販売機に生まれ変わった俺は迷宮を彷徨う 3rd season"
+      ]
+    },
+    {
+      "id": "P092",
+      "label": "土田玲央",
+      "degree": 6,
+      "weightedDegree": 10,
+      "degreeCentrality": 0.3158,
+      "betweenness": 0.0023,
+      "closeness": 0.5758,
+      "eigenvector": 0.1934,
+      "community": 1,
+      "appearances": 9,
+      "works": [
+        "BEYBLADE X ベイキングダム編",
+        "おねがいアイプリ",
+        "ゴーストコンサート missing Songs",
+        "ポンコツ風紀委員とスカート丈が不適切なJKの話",
+        "ヤニねこ",
+        "ワールド イズ ダンシング",
+        "乙女ゲー世界はモブに厳しい世界です2",
+        "傷だらけ聖女より報復をこめて Season2",
+        "魔入りました！入間くん 第4シリーズ"
+      ]
+    },
+    {
+      "id": "P050",
+      "label": "小林大紀",
+      "degree": 6,
+      "weightedDegree": 9,
+      "degreeCentrality": 0.3158,
+      "betweenness": 0.0021,
+      "closeness": 0.5758,
+      "eigenvector": 0.1575,
+      "community": 3,
+      "appearances": 7,
+      "works": [
+        "Battle Spirits [Re] 絶界の空",
+        "レッツゴー怪奇組",
+        "勇者パーティを追い出された器用貧乏",
+        "神の庭付き楠木邸",
+        "花ざかりの君たちへ",
+        "花ざかりの君たちへ 第2期",
+        "追放されたチート付与魔術師は気ままなセカンドライフを謳歌する。"
+      ]
+    },
+    {
+      "id": "P009",
+      "label": "伊東健人",
+      "degree": 7,
+      "weightedDegree": 8,
+      "degreeCentrality": 0.3684,
+      "betweenness": 0.0244,
+      "closeness": 0.6129,
+      "eigenvector": 0.1447,
+      "community": 1,
+      "appearances": 6,
+      "works": [
+        "【推しの子】第3期",
+        "リィンカーネーションの花弁",
+        "岩元先輩ノ推薦",
+        "桃源暗鬼 第2期",
+        "火喰鳥 羽州ぼろ鳶組",
+        "異世界の沙汰は社畜次第"
+      ]
+    },
+    {
+      "id": "P035",
+      "label": "神尾晋一郎",
+      "degree": 5,
+      "weightedDegree": 7,
+      "degreeCentrality": 0.2632,
+      "betweenness": 0.0109,
+      "closeness": 0.5588,
+      "eigenvector": 0.0937,
+      "community": 2,
+      "appearances": 6,
+      "works": [
+        "ダイヤのA actII Second Season",
+        "天は赤い河のほとり",
+        "左ききのエレン",
+        "自称悪役令嬢な婚約者の観察記録。",
+        "落第賢者の学院無双 ～二度目の転生、Sランクチート魔術師冒険録～",
+        "逃げ上手の若君 第2期"
+      ]
+    },
+    {
+      "id": "P068",
+      "label": "白石兼斗",
+      "degree": 6,
+      "weightedDegree": 6,
+      "degreeCentrality": 0.3158,
+      "betweenness": 0.0015,
+      "closeness": 0.5588,
+      "eigenvector": 0.0869,
+      "community": 3,
+      "appearances": 2,
+      "works": [
+        "ふんばるず",
+        "綺麗にしてもらえますか。"
+      ]
+    },
+    {
+      "id": "P080",
+      "label": "高野大河",
+      "degree": 5,
+      "weightedDegree": 5,
+      "degreeCentrality": 0.2632,
+      "betweenness": 0.0,
+      "closeness": 0.5278,
+      "eigenvector": 0.06,
+      "community": 3,
+      "appearances": 1,
+      "works": [
+        "ふんばるず"
+      ]
+    },
+    {
+      "id": "P084",
+      "label": "田尻浩章",
+      "degree": 3,
+      "weightedDegree": 3,
+      "degreeCentrality": 0.1579,
+      "betweenness": 0.0,
+      "closeness": 0.4634,
+      "eigenvector": 0.0379,
+      "community": 2,
+      "appearances": 1,
+      "works": [
+        "ダイヤのA actII Second Season"
+      ]
+    },
+    {
+      "id": "P043",
+      "label": "木村隼人",
+      "degree": 2,
+      "weightedDegree": 2,
+      "degreeCentrality": 0.1053,
+      "betweenness": 0.0,
+      "closeness": 0.4634,
+      "eigenvector": 0.0316,
+      "community": 1,
+      "appearances": 1,
+      "works": [
+        "岩元先輩ノ推薦"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "from": "P100",
+      "to": "P133",
+      "weight": 6,
+      "works": [
+        "TRIGUN STARGAZE",
+        "呪術廻戦 死滅回游 前編",
+        "あかね噺",
+        "オタクに優しいギャルはいない!?",
+        "新テニスの王子様 U-17 WORLD CUP 決勝メンバー決定戦",
+        "超巡！超条先輩"
+      ]
+    },
+    {
+      "from": "P016",
+      "to": "P112",
+      "weight": 3,
+      "works": [
+        "Fate/strange Fake",
+        "Duel Masters LOST 忘却の太陽",
+        "Duel Masters LOST 断罪の少年"
+      ]
+    },
+    {
+      "from": "P052",
+      "to": "P107",
+      "weight": 3,
+      "works": [
+        "花ざかりの君たちへ",
+        "花ざかりの君たちへ 第2期",
+        "ふんばるず"
+      ]
+    },
+    {
+      "from": "P053",
+      "to": "P056",
+      "weight": 3,
+      "works": [
+        "呪術廻戦 死滅回游 前編",
+        "レッツゴー怪奇組",
+        "BEYBLADE X ベイキングダム編"
+      ]
+    },
+    {
+      "from": "P053",
+      "to": "P092",
+      "weight": 3,
+      "works": [
+        "ワールド イズ ダンシング",
+        "傷だらけ聖女より報復をこめて Season2",
+        "BEYBLADE X ベイキングダム編"
+      ]
+    },
+    {
+      "from": "P009",
+      "to": "P056",
+      "weight": 2,
+      "works": [
+        "岩元先輩ノ推薦",
+        "桃源暗鬼 第2期"
+      ]
+    },
+    {
+      "from": "P016",
+      "to": "P138",
+      "weight": 2,
+      "works": [
+        "Fate/strange Fake",
+        "ふんばるず"
+      ]
+    },
+    {
+      "from": "P018",
+      "to": "P082",
+      "weight": 2,
+      "works": [
+        "ガンバレ！中村くん!!",
+        "東京リベンジャーズ 三天戦争編"
+      ]
+    },
+    {
+      "from": "P018",
+      "to": "P100",
+      "weight": 2,
+      "works": [
+        "あかね噺",
+        "骸骨騎士様、只今異世界へお出掛け中II"
+      ]
+    },
+    {
+      "from": "P018",
+      "to": "P133",
+      "weight": 2,
+      "works": [
+        "あかね噺",
+        "魔入りました！入間くん 第4シリーズ"
+      ]
+    },
+    {
+      "from": "P018",
+      "to": "P138",
+      "weight": 2,
+      "works": [
+        "ガンバレ！中村くん!!",
+        "刃牙道"
+      ]
+    },
+    {
+      "from": "P035",
+      "to": "P112",
+      "weight": 2,
+      "works": [
+        "ダイヤのA actII Second Season",
+        "左ききのエレン"
+      ]
+    },
+    {
+      "from": "P035",
+      "to": "P138",
+      "weight": 2,
+      "works": [
+        "左ききのエレン",
+        "逃げ上手の若君 第2期"
+      ]
+    },
+    {
+      "from": "P050",
+      "to": "P052",
+      "weight": 2,
+      "works": [
+        "花ざかりの君たちへ",
+        "花ざかりの君たちへ 第2期"
+      ]
+    },
+    {
+      "from": "P050",
+      "to": "P102",
+      "weight": 2,
+      "works": [
+        "勇者パーティを追い出された器用貧乏",
+        "神の庭付き楠木邸"
+      ]
+    },
+    {
+      "from": "P050",
+      "to": "P107",
+      "weight": 2,
+      "works": [
+        "花ざかりの君たちへ",
+        "花ざかりの君たちへ 第2期"
+      ]
+    },
+    {
+      "from": "P052",
+      "to": "P092",
+      "weight": 2,
+      "works": [
+        "ポンコツ風紀委員とスカート丈が不適切なJKの話",
+        "BEYBLADE X ベイキングダム編"
+      ]
+    },
+    {
+      "from": "P052",
+      "to": "P100",
+      "weight": 2,
+      "works": [
+        "DARK MOON -黒の月:月の祭壇-",
+        "ポンコツ風紀委員とスカート丈が不適切なJKの話"
+      ]
+    },
+    {
+      "from": "P056",
+      "to": "P082",
+      "weight": 2,
+      "works": [
+        "アルネの事件簿",
+        "ガンバレ！中村くん!!"
+      ]
+    },
+    {
+      "from": "P056",
+      "to": "P100",
+      "weight": 2,
+      "works": [
+        "呪術廻戦 死滅回游 前編",
+        "桃源暗鬼 第2期"
+      ]
+    },
+    {
+      "from": "P056",
+      "to": "P102",
+      "weight": 2,
+      "works": [
+        "Dr.STONE SCIENCE FUTURE 第3クール",
+        "桃源暗鬼 第2期"
+      ]
+    },
+    {
+      "from": "P056",
+      "to": "P133",
+      "weight": 2,
+      "works": [
+        "呪術廻戦 死滅回游 前編",
+        "君のことが大大大大大好きな100人の彼女 第3期"
+      ]
+    },
+    {
+      "from": "P082",
+      "to": "P102",
+      "weight": 2,
+      "works": [
+        "キルアオ",
+        "アオアシ Season2"
+      ]
+    },
+    {
+      "from": "P082",
+      "to": "P138",
+      "weight": 2,
+      "works": [
+        "ガンバレ！中村くん!!",
+        "野生のラスボスが現れた！ 第2期"
+      ]
+    },
+    {
+      "from": "P092",
+      "to": "P100",
+      "weight": 2,
+      "works": [
+        "ポンコツ風紀委員とスカート丈が不適切なJKの話",
+        "ヤニねこ"
+      ]
+    },
+    {
+      "from": "P100",
+      "to": "P102",
+      "weight": 2,
+      "works": [
+        "勇者パーティを追い出された器用貧乏",
+        "桃源暗鬼 第2期"
+      ]
+    },
+    {
+      "from": "P100",
+      "to": "P112",
+      "weight": 2,
+      "works": [
+        "BLACK TORCH",
+        "桃源暗鬼 第2期"
+      ]
+    },
+    {
+      "from": "P102",
+      "to": "P133",
+      "weight": 2,
+      "works": [
+        "勇者のクズ",
+        "神の雫"
+      ]
+    },
+    {
+      "from": "P112",
+      "to": "P138",
+      "weight": 2,
+      "works": [
+        "Fate/strange Fake",
+        "左ききのエレン"
+      ]
+    },
+    {
+      "from": "P009",
+      "to": "P043",
+      "weight": 1,
+      "works": [
+        "岩元先輩ノ推薦"
+      ]
+    },
+    {
+      "from": "P009",
+      "to": "P100",
+      "weight": 1,
+      "works": [
+        "桃源暗鬼 第2期"
+      ]
+    },
+    {
+      "from": "P009",
+      "to": "P102",
+      "weight": 1,
+      "works": [
+        "桃源暗鬼 第2期"
+      ]
+    },
+    {
+      "from": "P009",
+      "to": "P107",
+      "weight": 1,
+      "works": [
+        "桃源暗鬼 第2期"
+      ]
+    },
+    {
+      "from": "P009",
+      "to": "P112",
+      "weight": 1,
+      "works": [
+        "桃源暗鬼 第2期"
+      ]
+    },
+    {
+      "from": "P009",
+      "to": "P133",
+      "weight": 1,
+      "works": [
+        "火喰鳥 羽州ぼろ鳶組"
+      ]
+    },
+    {
+      "from": "P016",
+      "to": "P018",
+      "weight": 1,
+      "works": [
+        "自動販売機に生まれ変わった俺は迷宮を彷徨う 3rd season"
+      ]
+    },
+    {
+      "from": "P016",
+      "to": "P052",
+      "weight": 1,
+      "works": [
+        "ふんばるず"
+      ]
+    },
+    {
+      "from": "P016",
+      "to": "P068",
+      "weight": 1,
+      "works": [
+        "ふんばるず"
+      ]
+    },
+    {
+      "from": "P016",
+      "to": "P080",
+      "weight": 1,
+      "works": [
+        "ふんばるず"
+      ]
+    },
+    {
+      "from": "P016",
+      "to": "P082",
+      "weight": 1,
+      "works": [
+        "スノウボールアース"
+      ]
+    },
+    {
+      "from": "P016",
+      "to": "P100",
+      "weight": 1,
+      "works": [
+        "特装合体ロボ ジョブレイバー 第2期"
+      ]
+    },
+    {
+      "from": "P016",
+      "to": "P107",
+      "weight": 1,
+      "works": [
+        "ふんばるず"
+      ]
+    },
+    {
+      "from": "P018",
+      "to": "P052",
+      "weight": 1,
+      "works": [
+        "ぐらんぶる Season 3"
+      ]
+    },
+    {
+      "from": "P018",
+      "to": "P056",
+      "weight": 1,
+      "works": [
+        "ガンバレ！中村くん!!"
+      ]
+    },
+    {
+      "from": "P018",
+      "to": "P092",
+      "weight": 1,
+      "works": [
+        "魔入りました！入間くん 第4シリーズ"
+      ]
+    },
+    {
+      "from": "P018",
+      "to": "P102",
+      "weight": 1,
+      "works": [
+        "転生したらスライムだった件 第4期"
+      ]
+    },
+    {
+      "from": "P035",
+      "to": "P053",
+      "weight": 1,
+      "works": [
+        "天は赤い河のほとり"
+      ]
+    },
+    {
+      "from": "P035",
+      "to": "P082",
+      "weight": 1,
+      "works": [
+        "ダイヤのA actII Second Season"
+      ]
+    },
+    {
+      "from": "P035",
+      "to": "P084",
+      "weight": 1,
+      "works": [
+        "ダイヤのA actII Second Season"
+      ]
+    },
+    {
+      "from": "P043",
+      "to": "P056",
+      "weight": 1,
+      "works": [
+        "岩元先輩ノ推薦"
+      ]
+    },
+    {
+      "from": "P050",
+      "to": "P053",
+      "weight": 1,
+      "works": [
+        "レッツゴー怪奇組"
+      ]
+    },
+    {
+      "from": "P050",
+      "to": "P056",
+      "weight": 1,
+      "works": [
+        "レッツゴー怪奇組"
+      ]
+    },
+    {
+      "from": "P050",
+      "to": "P100",
+      "weight": 1,
+      "works": [
+        "勇者パーティを追い出された器用貧乏"
+      ]
+    },
+    {
+      "from": "P052",
+      "to": "P053",
+      "weight": 1,
+      "works": [
+        "BEYBLADE X ベイキングダム編"
+      ]
+    },
+    {
+      "from": "P052",
+      "to": "P056",
+      "weight": 1,
+      "works": [
+        "BEYBLADE X ベイキングダム編"
+      ]
+    },
+    {
+      "from": "P052",
+      "to": "P068",
+      "weight": 1,
+      "works": [
+        "ふんばるず"
+      ]
+    },
+    {
+      "from": "P052",
+      "to": "P080",
+      "weight": 1,
+      "works": [
+        "ふんばるず"
+      ]
+    },
+    {
+      "from": "P052",
+      "to": "P138",
+      "weight": 1,
+      "works": [
+        "ふんばるず"
+      ]
+    },
+    {
+      "from": "P053",
+      "to": "P082",
+      "weight": 1,
+      "works": [
+        "PSYREN -サイレン-"
+      ]
+    },
+    {
+      "from": "P053",
+      "to": "P100",
+      "weight": 1,
+      "works": [
+        "呪術廻戦 死滅回游 前編"
+      ]
+    },
+    {
+      "from": "P053",
+      "to": "P102",
+      "weight": 1,
+      "works": [
+        "穏やか貴族の休暇のすすめ。"
+      ]
+    },
+    {
+      "from": "P053",
+      "to": "P133",
+      "weight": 1,
+      "works": [
+        "呪術廻戦 死滅回游 前編"
+      ]
+    },
+    {
+      "from": "P056",
+      "to": "P092",
+      "weight": 1,
+      "works": [
+        "BEYBLADE X ベイキングダム編"
+      ]
+    },
+    {
+      "from": "P056",
+      "to": "P107",
+      "weight": 1,
+      "works": [
+        "桃源暗鬼 第2期"
+      ]
+    },
+    {
+      "from": "P056",
+      "to": "P112",
+      "weight": 1,
+      "works": [
+        "桃源暗鬼 第2期"
+      ]
+    },
+    {
+      "from": "P056",
+      "to": "P138",
+      "weight": 1,
+      "works": [
+        "ガンバレ！中村くん!!"
+      ]
+    },
+    {
+      "from": "P068",
+      "to": "P080",
+      "weight": 1,
+      "works": [
+        "ふんばるず"
+      ]
+    },
+    {
+      "from": "P068",
+      "to": "P100",
+      "weight": 1,
+      "works": [
+        "綺麗にしてもらえますか。"
+      ]
+    },
+    {
+      "from": "P068",
+      "to": "P107",
+      "weight": 1,
+      "works": [
+        "ふんばるず"
+      ]
+    },
+    {
+      "from": "P068",
+      "to": "P138",
+      "weight": 1,
+      "works": [
+        "ふんばるず"
+      ]
+    },
+    {
+      "from": "P080",
+      "to": "P107",
+      "weight": 1,
+      "works": [
+        "ふんばるず"
+      ]
+    },
+    {
+      "from": "P080",
+      "to": "P138",
+      "weight": 1,
+      "works": [
+        "ふんばるず"
+      ]
+    },
+    {
+      "from": "P082",
+      "to": "P084",
+      "weight": 1,
+      "works": [
+        "ダイヤのA actII Second Season"
+      ]
+    },
+    {
+      "from": "P082",
+      "to": "P100",
+      "weight": 1,
+      "works": [
+        "日本三國"
+      ]
+    },
+    {
+      "from": "P082",
+      "to": "P112",
+      "weight": 1,
+      "works": [
+        "ダイヤのA actII Second Season"
+      ]
+    },
+    {
+      "from": "P082",
+      "to": "P133",
+      "weight": 1,
+      "works": [
+        "BLEACH 千年血戦篇 第4クール"
+      ]
+    },
+    {
+      "from": "P084",
+      "to": "P112",
+      "weight": 1,
+      "works": [
+        "ダイヤのA actII Second Season"
+      ]
+    },
+    {
+      "from": "P092",
+      "to": "P133",
+      "weight": 1,
+      "works": [
+        "魔入りました！入間くん 第4シリーズ"
+      ]
+    },
+    {
+      "from": "P100",
+      "to": "P107",
+      "weight": 1,
+      "works": [
+        "桃源暗鬼 第2期"
+      ]
+    },
+    {
+      "from": "P100",
+      "to": "P138",
+      "weight": 1,
+      "works": [
+        "最強の職業は勇者でも賢者でもなく鑑定士(仮)らしいですよ？"
+      ]
+    },
+    {
+      "from": "P102",
+      "to": "P107",
+      "weight": 1,
+      "works": [
+        "桃源暗鬼 第2期"
+      ]
+    },
+    {
+      "from": "P102",
+      "to": "P112",
+      "weight": 1,
+      "works": [
+        "桃源暗鬼 第2期"
+      ]
+    },
+    {
+      "from": "P107",
+      "to": "P112",
+      "weight": 1,
+      "works": [
+        "桃源暗鬼 第2期"
+      ]
+    },
+    {
+      "from": "P107",
+      "to": "P138",
+      "weight": 1,
+      "works": [
+        "ふんばるず"
+      ]
+    },
+    {
+      "from": "P112",
+      "to": "P133",
+      "weight": 1,
+      "works": [
+        "炎の闘球女 ドッジ弾子"
+      ]
+    }
+  ],
+  "communities": [
+    {
+      "id": 1,
+      "size": 9,
+      "members": [
+        "伊東健人",
+        "江口拓也",
+        "木村隼人",
+        "斉藤壮馬",
+        "榊原優希",
+        "土田玲央",
+        "長岡龍歩",
+        "中島ヨシキ",
+        "三木眞一郎"
+      ]
+    },
+    {
+      "id": 2,
+      "size": 6,
+      "members": [
+        "鵜澤正太郎",
+        "神尾晋一郎",
+        "武内駿輔",
+        "田尻浩章",
+        "羽多野渉",
+        "三宅健太"
+      ]
+    },
+    {
+      "id": 3,
+      "size": 5,
+      "members": [
+        "小林大紀",
+        "駒田航",
+        "白石兼斗",
+        "高野大河",
+        "西山宏太朗"
+      ]
+    }
+  ]
+}

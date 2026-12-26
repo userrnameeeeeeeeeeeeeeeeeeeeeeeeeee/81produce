@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>81 Produce 2026 男性聲優共同出演網絡</title>
+<script src="https://unpkg.com/vis-network/standalone/umd/vis-network.min.js"></script>
+<style>
+:root{--bg:#0b1020;--panel:#141c31;--panel2:#1b2741;--text:#edf2ff;--muted:#aab6d3;--accent:#8fb8ff;--line:#293653}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font-family:system-ui,-apple-system,"Noto Sans TC",sans-serif}
+header{padding:24px clamp(18px,4vw,48px);background:linear-gradient(120deg,#172747,#11182c);border-bottom:1px solid var(--line)}
+h1{font-size:clamp(23px,3vw,34px);margin:0 0 8px}header p{color:var(--muted);margin:0;line-height:1.7}
+main{padding:20px clamp(14px,3vw,36px) 42px;max-width:1600px;margin:auto}
+.stats{display:grid;grid-template-columns:repeat(5,minmax(120px,1fr));gap:12px;margin-bottom:16px}
+.stat,.panel{background:var(--panel);border:1px solid var(--line);border-radius:14px}
+.stat{padding:14px 16px}.stat small{display:block;color:var(--muted);font-size:12px}.stat strong{font-size:25px}
+.layout{display:grid;grid-template-columns:minmax(0,1fr) 330px;gap:14px}
+.toolbar{display:flex;flex-wrap:wrap;gap:9px;padding:13px;border-bottom:1px solid var(--line);align-items:center}
+input,select,button{background:var(--panel2);color:var(--text);border:1px solid #3a4a6b;border-radius:8px;padding:9px 11px;font:inherit}
+button{cursor:pointer}button:hover{border-color:var(--accent)}input{min-width:180px}
+#network{height:660px;background:#0e1629;border-radius:0 0 14px 14px}
+.panel{padding:17px;margin-bottom:14px}.panel h2{font-size:17px;margin:0 0 12px}.panel p,.panel li{color:var(--muted);font-size:14px;line-height:1.65}
+#detail h3{margin:0 0 8px;font-size:21px}.metric{display:flex;justify-content:space-between;border-bottom:1px solid var(--line);padding:8px 0;font-size:13px}
+.metric span:last-child{font-weight:650;color:#fff}
+.legend{display:flex;gap:10px;flex-wrap:wrap;font-size:12px;color:var(--muted)}.dot{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:5px}
+.note{font-size:12px;color:var(--muted);line-height:1.7}
+ol,ul{padding-left:20px}.tag{display:inline-block;padding:3px 8px;border-radius:20px;background:#273957;color:#cfe0ff;font-size:11px;margin:2px}
+footer{color:var(--muted);font-size:12px;padding:18px 0}
+@media(max-width:900px){.layout{grid-template-columns:1fr}.stats{grid-template-columns:repeat(2,1fr)}#network{height:560px}}
+</style>
+</head>
+<body>
+<header><h1>81 Produce 男性聲優｜2026 新番共同出演網絡</h1>
+<p>以共同出演作品建立聲優合作網絡。點選節點查看個人資料；拖曳、縮放、搜尋及篩選群組，觀察合作關係。</p></header>
+<main>
+<div class="stats" id="stats"></div>
+<div class="layout">
+<section class="panel" style="padding:0;overflow:hidden">
+<div class="toolbar">
+<input id="search" placeholder="搜尋聲優姓名…">
+<select id="community"><option value="all">所有群組</option></select>
+<select id="metric"><option value="weightedDegree">節點大小：加權度數</option><option value="degree">節點大小：合作對象數</option><option value="betweenness">節點大小：中介中心性</option><option value="appearances">節點大小：出演作品數</option></select>
+<button id="reset">重設視圖</button><button id="labels">切換標籤</button>
+</div>
+<div id="network"></div>
+</section>
+<aside>
+<div class="panel" id="detail"><h2>節點資訊</h2><p>請點選左側網絡圖中的聲優節點。</p></div>
+<div class="panel"><h2>圖例與指標</h2>
+<div class="legend" id="legend"></div>
+<p><b>節點大小</b>：依上方選單切換。<br><b>節點顏色</b>：代表社群分群結果。<br><b>連線粗細</b>：共同出演作品數，越粗代表共同出演越多。</p>
+<p class="note">社群以加權模組度（weighted modularity）貪婪法分群；中心性指標由目前收錄的網絡計算。</p></div>
+<div class="panel"><h2>研究觀察</h2><div id="insights"></div></div>
+<div class="panel"><h2>研究限制</h2><p>原始資料標示為 2026-12-02 初版，部分資料尚未逐筆核對，且並非全年完整資料。官方名單 159 人中，目前有出演紀錄者 20 人；未出現在網絡中的人不代表沒有出演或合作，只代表目前資料尚未收錄。</p></div>
+</aside></div>
+<footer>資料來源：使用者提供之 Excel 初版（閱讀說明、聲優節點、作品節點、出演明細、共同出演明細、關聯邊表）。本網站為課堂分析展示用途。</footer>
+</main>
+<script>
+fetch('./data.json').then(r=>r.json()).then(data=>{
+const colors=['#70c1b3','#f4a261','#a78bfa','#f07178','#82aaff','#e9c46a','#55a7d8','#d98bc7','#9bd36a','#ff9f68'];
+const $=id=>document.getElementById(id);
+const stats=data.stats;
+$('stats').innerHTML=[
+['有出演紀錄聲優',stats.nodes],['不同合作配對',stats.edges],['出演作品紀錄',stats.appearances],['合作配對事件',stats.pairEvents],['社群群組',stats.communities]
+].map(x=>`<div class="stat"><small>${x[0]}</small><strong>${x[1]}</strong></div>`).join('');
+data.communities.forEach(c=>{$('community').insertAdjacentHTML('beforeend',`<option value="${c.id}">群組 ${c.id}（${c.size}人）</option>`)});
+$('legend').innerHTML=data.communities.map(c=>`<span><i class="dot" style="background:${colors[(c.id-1)%colors.length]}"></i>群組 ${c.id}（${c.size}）</span>`).join('');
+const maxMetric=key=>Math.max(1,...data.nodes.map(n=>Number(n[key])||0));
+let showLabels=true;
+const nodeSet=new vis.DataSet(),edgeSet=new vis.DataSet();
+function nodeSize(n,key){let v=Number(n[key])||0,m=maxMetric(key);return 10+24*Math.sqrt(v/m)}
+function makeNodes(key='weightedDegree',filter='all',q=''){
+nodeSet.clear();
+data.nodes.filter(n=>(filter==='all'||String(n.community)===filter)&&n.label.toLowerCase().includes(q.toLowerCase())).forEach(n=>{
+nodeSet.add({id:n.id,label:showLabels?n.label:'',title:`${n.label}\n合作對象：${n.degree}\n加權度數：${n.weightedDegree}\n出演作品：${n.appearances}`,size:nodeSize(n,key),color:{background:colors[(n.community-1)%colors.length],border:'#e7efff',highlight:{background:'#fff',border:'#fff'}},font:{color:'#edf2ff',size:13},borderWidth:1.5});
+});
+const visible=new Set(nodeSet.getIds());
+edgeSet.clear();data.edges.filter(e=>visible.has(e.from)&&visible.has(e.to)).forEach((e,i)=>edgeSet.add({id:i,from:e.from,to:e.to,value:e.weight,width:1+e.weight*1.1,title:`共同出演 ${e.weight} 部作品\n${e.works.join('、')}`,color:{color:'#60718f',highlight:'#f6c86b',hover:'#a9c8ff'},smooth:{type:'continuous'}}));
+}
+const network=new vis.Network($('network'),{nodes:nodeSet,edges:edgeSet},{physics:{stabilization:{iterations:180},barnesHut:{gravitationalConstant:-4500,springLength:145,springConstant:.035}},interaction:{hover:true,tooltipDelay:120,zoomView:true,dragView:true},nodes:{shape:'dot'},edges:{selectionWidth:2}});
+function showDetail(id){
+const n=data.nodes.find(x=>x.id===id);if(!n)return;
+const linked=data.edges.filter(e=>e.from===id||e.to===id).sort((a,b)=>b.weight-a.weight);
+$('detail').innerHTML=`<h2>節點資訊</h2><h3>${n.label}</h3><span class="tag">群組 ${n.community}</span><div class="metric"><span>合作對象數（Degree）</span><span>${n.degree}</span></div><div class="metric"><span>加權度數（Weighted Degree）</span><span>${n.weightedDegree}</span></div><div class="metric"><span>度中心性</span><span>${n.degreeCentrality}</span></div><div class="metric"><span>中介中心性</span><span>${n.betweenness}</span></div><div class="metric"><span>接近中心性</span><span>${n.closeness}</span></div><div class="metric"><span>特徵向量中心性</span><span>${n.eigenvector}</span></div><div class="metric"><span>收錄出演作品</span><span>${n.appearances}</span></div><h2 style="margin-top:15px">共同出演對象</h2>${linked.length?linked.map(e=>{let other=data.nodes.find(x=>x.id===(e.from===id?e.to:e.from));return `<p><b>${other?.label||''}</b>：${e.weight} 部<br><span class="note">${e.works.join('、')}</span></p>`}).join(''):'<p>目前沒有共同出演連線。</p>'}<h2>出演作品</h2><p>${n.works.join('、')||'無'}</p>`;
+}
+network.on('click',p=>{if(p.nodes.length)showDetail(p.nodes[0])});
+function refresh(){makeNodes($('metric').value,$('community').value,$('search').value)}
+$('search').addEventListener('input',refresh);$('community').addEventListener('change',refresh);$('metric').addEventListener('change',refresh);
+$('reset').onclick=()=>{network.fit({animation:true});$('search').value='';$('community').value='all';refresh()};
+$('labels').onclick=()=>{showLabels=!showLabels;refresh()};
+const top=[...data.nodes].sort((a,b)=>b.weightedDegree-a.weightedDegree).slice(0,3);
+const bridges=[...data.nodes].sort((a,b)=>b.betweenness-a.betweenness).slice(0,3);
+$('insights').innerHTML=`<p><b>加權合作度數較高者</b><br>${top.map(n=>`${n.label}（${n.weightedDegree}）`).join('、')}</p><p><b>中介中心性較高者</b><br>${bridges.map(n=>`${n.label}（${n.betweenness.toFixed(3)}）`).join('、')}</p><p class="note">這些是依目前資料計算的探索線索。解讀時應搭配作品明細與資料涵蓋限制，不宜直接等同人氣或演技。</p>`;
+makeNodes();network.fit();
+});
+</script>
+</body></html>
